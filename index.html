@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delivery Food — Доставка еды на дом</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Шапка -->
+    <header>
+        <div class="header-content">
+            <div class="logo">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' fill='%23007bff'/%3E%3Ctext x='50%' y='50%' fill='white' font-size='12' text-anchor='middle' dominant-baseline='middle'%3EDF%3C/text%3E%3C/svg%3E" alt="Logo">
+                <span class="logo-text">Delivery Food</span>
+            </div>
+            <div class="header-buttons">
+                <button class="btn btn-login">Войти</button>
+                <button class="btn btn-cart">Корзина</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Контент -->
+    <div class="container">
+        <div class="banner">
+            <div class="banner-text">
+                <h1>Онлайн-сервис доставки еды на дом</h1>
+                <p>Блюда из любимого ресторана привезет курьер в перчатках, маске и с антисептиком</p>
+            </div>
+            <div class="banner-image">
+                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1200&q=80" alt="Свежие продукты">
+            </div>
+        </div>
+
+        <main>
+            <h2 class="section-title">Рестораны</h2>
+            <div class="search-bar">
+                <input type="text" class="search-input" placeholder="Поиск блюд и ресторанов">
+            </div>
+            <div class="restaurants-grid">
+                <!-- Карточки ресторанов -->
+                <div class="restaurant-card">
+                    <div class="restaurant-image">
+                        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Пицца плюс">
+                    </div>
+                    <div class="restaurant-info">
+                        <div class="restaurant-name">Пицца плюс</div>
+                        <div class="restaurant-meta">
+                            <div class="rating">★ <span>4.5</span></div>
+                            <span>От 900 ₽ • Пицца</span>
+                            <span class="delivery-time">50 мин</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="restaurant-card">
+                    <div class="restaurant-image">
+                        <img src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Тануки">
+                    </div>
+                    <div class="restaurant-info">
+                        <div class="restaurant-name">Тануки</div>
+                        <div class="restaurant-meta">
+                            <div class="rating">★<span>4.5</span></div>
+                            <span>От 900 ₽ • Пицца</span>
+                            <span class="delivery-time">50 мин</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="restaurant-card">
+                    <div class="restaurant-image">
+                        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="FoodBand">
+                    </div>
+                    <div class="restaurant-info">
+                        <div class="restaurant-name">FoodBand</div>
+                        <div class="restaurant-meta">
+                            <div class="rating">★<span>4.5</span></div>
+                            <span>От 900 ₽ • Пицца</span>
+                            <span class="delivery-time">50 мин</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="restaurant-card">
+                    <div class="restaurant-image">
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Жадина-пицца">
+                    </div>
+                    <div class="restaurant-info">
+                        <div class="restaurant-name">Жадина-пицца</div>
+                        <div class="restaurant-meta">
+                            <div class="rating">★<span>4.5</span></div>
+                            <span>От 900 ₽ • Пицца</span>
+                            <span class="delivery-time">50 мин</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="restaurant-card">
+                    <div class="restaurant-image">
+                        <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Точка еды">
+                    </div>
+                    <div class="restaurant-info">
+                        <div class="restaurant-name">Точка еды</div>
+                        <div class="restaurant-meta">
+                            <div class="rating">★<span>4.5</span></div>
+                            <span>От 900 ₽ • Пицца</span>
+                            <span class="delivery-time">50 мин</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="restaurant-card">
+                    <div class="restaurant-image">
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="PizzaBurger">
+                    </div>
+                    <div class="restaurant-info">
+                        <div class="restaurant-name">PizzaBurger</div>
+                        <div class="restaurant-meta">
+                            <div class="rating">★<span>4.5</span></div>
+                            <span>От 900 ₽ • Пицца</span>
+                            <span class="delivery-time">50 мин</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Подвал -->
+    <footer>
+        <div class="footer-content">
+            <div class="logo">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' fill='%23007bff'/%3E%3Ctext x='50%' y='50%' fill='white' font-size='12' text-anchor='middle' dominant-baseline='middle'%3EDF%3C/text%3E%3C/svg%3E" alt="Logo">
+                <span class="logo-text">Delivery Food</span>
+            </div>
+            <div class="footer-links">
+                <a href="#">Ресторанам</a>
+                <a href="#">Курьерам</a>
+                <a href="#">Пресс-центр</a>
+                <a href="#">Контакты</a>
+            </div>
+            <div class="social-icons">
+                <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-vk"></i></a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
