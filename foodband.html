@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodBand — Delivery Food</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <div class="logo">
+                <a href="index.html" class="logo-link">
+                    <img src="image/logo.png" alt="Delivery Food — Главная">
+                    <span class="logo-text"></span>
+                </a>
+            </div>
+            <div class="header-buttons">
+                <button class="btn btn-login">Войти</button>
+                <button class="btn btn-cart" id="open-cart-btn">Корзина</button>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="restaurant-header">
+            <h1>FoodBand</h1>
+            <div class="restaurant-meta">
+                <div class="rating">★<span>4.5</span></div>
+                <span>От 450 ₽ • Европейская кухня</span>
+            </div>
+        </div>
+
+        <div class="menu-grid" id="menu-grid">
+            <div class="menu-item" data-name="Цезарь с курицей" data-price="380" data-desc="Курица, айсберг, сухарики, пармезан, соус">
+                <div class="menu-image">
+                    <img src="image/roll.jpg" alt="Цезарь с курицей">
+                </div>
+                <div class="menu-info">
+                    <h3>Цезарь с курицей</h3>
+                    <p>Курица, айсберг, сухарики, пармезан, соус</p>
+                    <div class="menu-actions">
+                        <button class="btn-add-to-cart">В корзину</button>
+                        <span class="price">380 ₽</span>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-item" data-name="Паста Карбонара" data-price="450" data-desc="Спагетти, бекон, яйцо, пармезан, перец">
+                <div class="menu-image">
+                    <img src="image/roll.jpg" alt="Паста Карбонара">
+                </div>
+                <div class="menu-info">
+                    <h3>Паста Карбонара</h3>
+                    <p>Спагетти, бекон, яйцо, пармезан, перец</p>
+                    <div class="menu-actions">
+                        <button class="btn-add-to-cart">В корзину</button>
+                        <span class="price">450 ₽</span>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-item" data-name="Стейк Рибай 200г" data-price="890" data-desc="Мраморная говядина, соус песто, овощи">
+                <div class="menu-image">
+                    <img src="image/roll.jpg" alt="Стейк Рибай">
+                </div>
+                <div class="menu-info">
+                    <h3>Стейк Рибай 200г</h3>
+                    <p>Мраморная говядина, соус песто, овощи</p>
+                    <div class="menu-actions">
+                        <button class="btn-add-to-cart">В корзину</button>
+                        <span class="price">890 ₽</span>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-item" data-name="Говяжий бургер" data-price="420" data-desc="Котлета, булочка бриошь, сыр, лук, соус">
+                <div class="menu-image">
+                    <img src="image/roll.jpg" alt="Говяжий бургер">
+                </div>
+                <div class="menu-info">
+                    <h3>Говяжий бургер</h3>
+                    <p>Котлета, булочка бриошь, сыр, лук, соус</p>
+                    <div class="menu-actions">
+                        <button class="btn-add-to-cart">В корзину</button>
+                        <span class="price">420 ₽</span>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-item" data-name="Тирамису" data-price="290" data-desc="Классический итальянский десерт">
+                <div class="menu-image">
+                    <img src="image/roll.jpg" alt="Тирамису">
+                </div>
+                <div class="menu-info">
+                    <h3>Тирамису</h3>
+                    <p>Классический итальянский десерт</p>
+                    <div class="menu-actions">
+                        <button class="btn-add-to-cart">В корзину</button>
+                        <span class="price">290 ₽</span>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-item" data-name="Латте" data-price="180" data-desc="Эспрессо, молоко, пена">
+                <div class="menu-image">
+                    <img src="image/roll.jpg" alt="Латте">
+                </div>
+                <div class="menu-info">
+                    <h3>Латте</h3>
+                    <p>Эспрессо, молоко, пена</p>
+                    <div class="menu-actions">
+                        <button class="btn-add-to-cart">В корзину</button>
+                        <span class="price">180 ₽</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="logo">
+                <a href="index.html" class="logo-link">
+                    <img src="image/logo.png" alt="Delivery Food — Главная">
+                    <span class="logo-text"></span>
+                </a>
+            </div>
+            <div class="footer-links">
+                <a href="#">Ресторанам</a>
+                <a href="#">Курьерам</a>
+                <a href="#">Пресс-центр</a>
+                <a href="#">Контакты</a>
+            </div>
+            <div class="social-icons">
+                <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-vk"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal-overlay" id="cart-modal">
+        <div class="modal-content">
+            <span class="modal-close" id="close-cart-btn">&times;</span>
+            <h2 class="modal-title">Ваша корзина</h2>
+            <div id="cart-items"></div>
+            <div id="cart-total" class="cart-total"></div>
+            <button id="checkout-btn" class="btn-checkout" style="display: none;">Оформить заказ</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

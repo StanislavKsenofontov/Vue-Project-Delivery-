@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Жадина-пицца — Delivery Food</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <div class="logo">
+                <a href="index.html" class="logo-link">
+                    <img src="image/logo.png" alt="Delivery Food — Главная">
+                    <span class="logo-text"></span>
+                </a>
+            </div>
+            <div class="header-buttons">
+                <button class="btn btn-login">Войти</button>
+                <button class="btn btn-cart" id="open-cart-btn">Корзина</button>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="restaurant-header">
+            <h1>Жадина-пицца</h1>
+            <div class="restaurant-meta">
+                <div class="rating">★<span>4.5</span></div>
+                <span>От 399 ₽ • Пицца</span>
+            </div>
+        </div>
+
+        <div class="menu-grid" id="menu-grid">
+            <div class="menu-item" data-name="Жадная" data-price="499" data-desc="Мини-пицца, моцарелла, колбаса, томат">
+                <div class="menu-image">
+                    <img src="image/roll.jpg" alt="Жадная">
+                </div>
+                <div class="menu-info">
+                    <h3>Жадная</h3>
+                    <p>Мини-пицца, моцарелла, колбаса, томат</p>
+                    <div class="menu-actions">
+                        <button class="btn-add-to-cart">В корзину</button>
+                        <span class="price">499 ₽</span>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-item" data-name="Мини-Пепперони" data-price="450" data-desc="25 см, пепперони, моцарелла">
+                <div class="menu-image">
+                    <img src="image/roll.jpg" alt="Мини-Пепперони">
+                </div>
+                <div class="menu-info">
+                    <h3>Мини-Пепперони</h3>
+                    <p>25 см, пепперони, моцарелла</p>
+                    <div class="menu-actions">
+                        <button class="btn-add-to-cart">В корзину</button>
+                        <span class="price">450 ₽</span>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-item" data-name="Эконом-Маргарита" data-price="399" data-desc="Томат, сыр, базилик">
+                <div class="menu-image">
+                    <img src="image/roll.jpg" alt="Эконом-Маргарита">
+                </div>
+                <div class="menu-info">
+                    <h3>Эконом-Маргарита</h3>
+                    <p>Томат, сыр, базилик</p>
+                    <div class="menu-actions">
+                        <button class="btn-add-to-cart">В корзину</button>
+                        <span class="price">399 ₽</span>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-item" data-name="Двойная Сырная" data-price="520" data-desc="Моцарелла, чеддер, пармезан">
+                <div class="menu-image">
+                    <img src="image/roll.jpg" alt="Двойная Сырная">
+                </div>
+                <div class="menu-info">
+                    <h3>Двойная Сырная</h3>
+                    <p>Моцарелла, чеддер, пармезан</p>
+                    <div class="menu-actions">
+                        <button class="btn-add-to-cart">В корзину</button>
+                        <span class="price">520 ₽</span>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-item" data-name="Овощная Лайт" data-price="420" data-desc="Болгарский перец, лук, шампиньоны">
+                <div class="menu-image">
+                    <img src="image/roll.jpg" alt="Овощная Лайт">
+                </div>
+                <div class="menu-info">
+                    <h3>Овощная Лайт</h3>
+                    <p>Болгарский перец, лук, шампиньоны</p>
+                    <div class="menu-actions">
+                        <button class="btn-add-to-cart">В корзину</button>
+                        <span class="price">420 ₽</span>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-item" data-name="Соус в подарок" data-price="0" data-desc="Чесночный или барбекю (к заказу от 800₽)">
+                <div class="menu-image">
+                    <img src="image/roll.jpg" alt="Соус в подарок">
+                </div>
+                <div class="menu-info">
+                    <h3>Соус в подарок</h3>
+                    <p>Чесночный или барбекю (к заказу от 800₽)</p>
+                    <div class="menu-actions">
+                        <button class="btn-add-to-cart">В корзину</button>
+                        <span class="price">Бесплатно</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="logo">
+                <a href="index.html" class="logo-link">
+                    <img src="image/logo.png" alt="Delivery Food — Главная">
+                    <span class="logo-text"></span>
+                </a>
+            </div>
+            <div class="footer-links">
+                <a href="#">Ресторанам</a>
+                <a href="#">Курьерам</a>
+                <a href="#">Пресс-центр</a>
+                <a href="#">Контакты</a>
+            </div>
+            <div class="social-icons">
+                <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-vk"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal-overlay" id="cart-modal">
+        <div class="modal-content">
+            <span class="modal-close" id="close-cart-btn">&times;</span>
+            <h2 class="modal-title">Ваша корзина</h2>
+            <div id="cart-items"></div>
+            <div id="cart-total" class="cart-total"></div>
+            <button id="checkout-btn" class="btn-checkout" style="display: none;">Оформить заказ</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

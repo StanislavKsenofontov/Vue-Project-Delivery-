@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Точка еды — Delivery Food</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <div class="logo">
+                <a href="index.html" class="logo-link">
+                    <img src="image/logo.png" alt="Delivery Food — Главная">
+                    <span class="logo-text"></span>
+                </a>
+            </div>
+            <div class="header-buttons">
+                <button class="btn btn-login">Войти</button>
+                <button class="btn btn-cart" id="open-cart-btn">Корзина</button>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="restaurant-header">
+            <h1>Точка еды</h1>
+            <div class="restaurant-meta">
+                <div class="rating">★<span>4.5</span></div>
+                <span>От 299 ₽ • Комплексы, обеды</span>
+            </div>
+        </div>
+
+        <div class="menu-grid" id="menu-grid">
+            <div class="menu-item" data-name="Комплекс №1" data-price="350" data-desc="Котлета, гречка, салат, хлеб, напиток">
+                <div class="menu-image">
+                    <img src="image/roll.jpg" alt="Комплекс №1">
+                </div>
+                <div class="menu-info">
+                    <h3>Комплекс №1</h3>
+                    <p>Котлета, гречка, салат, хлеб, напиток</p>
+                    <div class="menu-actions">
+                        <button class="btn-add-to-cart">В корзину</button>
+                        <span class="price">350 ₽</span>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-item" data-name="Бизнес-ланч" data-price="420" data-desc="Суп, второе, компот, хлеб">
+                <div class="menu-image">
+                    <img src="image/roll.jpg" alt="Бизнес-ланч">
+                </div>
+                <div class="menu-info">
+                    <h3>Бизнес-ланч</h3>
+                    <p>Суп, второе, компот, хлеб</p>
+                    <div class="menu-actions">
+                        <button class="btn-add-to-cart">В корзину</button>
+                        <span class="price">420 ₽</span>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-item" data-name="Студенческий" data-price="299" data-desc="Макароны с сыром, салат, чай">
+                <div class="menu-image">
+                    <img src="image/roll.jpg" alt="Студенческий">
+                </div>
+                <div class="menu-info">
+                    <h3>Студенческий</h3>
+                    <p>Макароны с сыром, салат, чай</p>
+                    <div class="menu-actions">
+                        <button class="btn-add-to-cart">В корзину</button>
+                        <span class="price">299 ₽</span>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-item" data-name="Диетический" data-price="380" data-desc="Куриная грудка, овощи на пару, квашеная капуста">
+                <div class="menu-image">
+                    <img src="image/roll.jpg" alt="Диетический">
+                </div>
+                <div class="menu-info">
+                    <h3>Диетический</h3>
+                    <p>Куриная грудка, овощи на пару, квашеная капуста</p>
+                    <div class="menu-actions">
+                        <button class="btn-add-to-cart">В корзину</button>
+                        <span class="price">380 ₽</span>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-item" data-name="Суп дня" data-price="180" data-desc="Борщ / Рассольник / Солянка (уточняйте)">
+                <div class="menu-image">
+                    <img src="image/roll.jpg" alt="Суп дня">
+                </div>
+                <div class="menu-info">
+                    <h3>Суп дня</h3>
+                    <p>Борщ / Рассольник / Солянка (уточняйте)</p>
+                    <div class="menu-actions">
+                        <button class="btn-add-to-cart">В корзину</button>
+                        <span class="price">180 ₽</span>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-item" data-name="Компот домашний" data-price="90" data-desc="Яблочный, клюквенный или узвар">
+                <div class="menu-image">
+                    <img src="image/roll.jpg" alt="Компот домашний">
+                </div>
+                <div class="menu-info">
+                    <h3>Компот домашний</h3>
+                    <p>Яблочный, клюквенный или узвар</p>
+                    <div class="menu-actions">
+                        <button class="btn-add-to-cart">В корзину</button>
+                        <span class="price">90 ₽</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="logo">
+                <a href="index.html" class="logo-link">
+                    <img src="image/logo.png" alt="Delivery Food — Главная">
+                    <span class="logo-text"></span>
+                </a>
+            </div>
+            <div class="footer-links">
+                <a href="#">Ресторанам</a>
+                <a href="#">Курьерам</a>
+                <a href="#">Пресс-центр</a>
+                <a href="#">Контакты</a>
+            </div>
+            <div class="social-icons">
+                <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-vk"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal-overlay" id="cart-modal">
+        <div class="modal-content">
+            <span class="modal-close" id="close-cart-btn">&times;</span>
+            <h2 class="modal-title">Ваша корзина</h2>
+            <div id="cart-items"></div>
+            <div id="cart-total" class="cart-total"></div>
+            <button id="checkout-btn" class="btn-checkout" style="display: none;">Оформить заказ</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
